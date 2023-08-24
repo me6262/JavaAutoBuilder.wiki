@@ -6,5 +6,10 @@ At the moment I have no plans to make a library for this. However, this may chan
 
 ### Project Structure
 
-the program assumes you are using the default folder structure of an frc command-based java project.
+the program assumes you are using the default folder structure of an frc command-based java project.s
+
 the json file will be placed in the deploy directory
+
+all of your commands should be in the src/main/java/frc/robot/commands directory
+
+# this is unfinished, it will be completed soon
